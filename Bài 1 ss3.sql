@@ -4,9 +4,9 @@ create database baitap;
 use baitap;
 CREATE TABLE PRODUCTS (
 ProductID INT PRIMARY KEY,
-ProductName VARCHAR(100),
-Category VARCHAR(50),
-OriginalPrice DECIMAL(18, 2)
+ProductName VARCHAR(100) not null,
+Category VARCHAR(50) not null,
+OriginalPrice DECIMAL(18, 2) check(OriginalPrice>=0)
 );
 INSERT INTO PRODUCTS (ProductID, ProductName, Category,
 OriginalPrice)
